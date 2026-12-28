@@ -3,7 +3,6 @@
   "description": "ESLint config for scuba-squad code standard",
   "version": "2.0.6",
   "public": true,
-  "main": ".eslintrc.json",
   "license": "MIT",
   "author": {
     "name": "Steve Winberg",
@@ -24,14 +23,26 @@
   ],
   "scripts": {
     "preversion": "npm test",
-    "test": "nyc --reporter=html --reporter=text mocha test"
+    "pretest": "npm run build",
+    "test": "node --test --experimental-test-coverage --test-coverage-include='*.js' --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info 'test/*.js'",
+    "build": "npm run lint",
+    "lint": "eslint .",
+    "lint:fix": "npm run lint -- --fix"
   },
   "engines": {
-    "node": ">= 10"
+    "node": ">=22.13.0"
   },
   "devDependencies": {
-    "mocha": "^8.4.0",
-    "nyc": "^15.0.0",
-    "unit.js": "^2.1.1"
-  }
+    "eslint": "^10.17.0"
+  },
+  "peerDependencies": {
+    "eslint": "^10.6.0"
+  },
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint-plugin-n": "^18.6.0",
+    "globals": "^17.15.0"
+  },
+  "type": "module",
+  "exports": "./eslint.config.js"
 }

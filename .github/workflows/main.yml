@@ -12,15 +12,9 @@ jobs:
     strategy:
       matrix:
         version:
-          - 10
-          - 11
-          - 12
-          - 13
-          - 14
-          - 15
-          - 16
-          - 17
-          - 18
+          - 22
+          - 24
+          - 26
     steps:
       - name: Checkout repository
         uses: actions/checkout@v3
@@ -30,3 +24,10 @@ jobs:
           node-version: ${{ matrix.version }}
       - name: Clean install dependencies and test
         run: npm cit
+      - name: Publish coverage to coveralls
+        if: matrix.version == 24
+        uses: coverallsapp/github-action@v2
+        with:
+          file: lcov.info
+          format: lcov
+          fail-on-error: false
