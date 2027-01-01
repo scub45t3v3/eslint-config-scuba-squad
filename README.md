@@ -1,6 +1,6 @@
 # eslint-config-scuba-squad
-[![Build Status](https://github.com/scub45t3v3/eslint-config-scuba-squad/workflows/CI/badge.svg?event=push)](https://github.com/scub45t3v3/eslint-config-scuba-squad/actions)
-[![Coverage Status](https://coveralls.io/repos/github/scub45t3v3/eslint-config-scuba-squad/badge.svg?branch=eslint-flat-config)](https://coveralls.io/github/scub45t3v3/eslint-config-scuba-squad?branch=eslint-flat-config)
+[![Build Status](https://github.com/scub45t3v3/eslint-config-scuba-squad/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/scub45t3v3/eslint-config-scuba-squad/actions/workflows/main.yml?query=branch%3Amaster)
+[![Coverage Status](https://coveralls.io/repos/github/scub45t3v3/eslint-config-scuba-squad/badge.svg?branch=master)](https://coveralls.io/github/scub45t3v3/eslint-config-scuba-squad?branch=master)
 
 ## Purpose
 Provide a standard shareable extendable ESLint configuration
