@@ -2,7 +2,6 @@
   "name": "eslint-config-scuba-squad",
   "description": "ESLint config for scuba-squad code standard",
   "version": "3.0.1",
-  "public": true,
   "license": "MIT",
   "author": {
     "name": "Steve Winberg",
@@ -10,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/scub45t3v3/eslint-config-scuba-squad"
+    "url": "git+https://github.com/scub45t3v3/eslint-config-scuba-squad.git"
   },
   "keywords": [
     "scuba-squad",
@@ -44,5 +43,11 @@
     "globals": "^17.15.0"
   },
   "type": "module",
-  "exports": "./eslint.config.js"
+  "exports": "./eslint.config.js",
+  "files": [
+    "eslint.config.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
